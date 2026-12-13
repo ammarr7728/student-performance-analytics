@@ -5,3 +5,7 @@ pandas==2.2.3
 scikit-learn==1.6.1
 joblib==1.6.0
 scipy
+transformers==4.48.3
+huggingface-hub==0.36.2
+safetensors
+sentencepiece
