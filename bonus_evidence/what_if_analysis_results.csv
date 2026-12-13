@@ -1,0 +1,9 @@
+Metric,Baseline,Modified
+Predicted Risk,high,low
+High Risk Probability,0.5317365729645379,0.1976049854050116
+Medium Risk Probability,0.34069917330839633,0.30031474214234277
+Low Risk Probability,0.12756425372706576,0.5020802724526456
+Predicted G3,8.83984425514573,8.40047575327722
+Pass Prediction,False,False
+Behaviour Cluster,School-supported,School-supported
+Cluster Border Margin,0.299,0.192

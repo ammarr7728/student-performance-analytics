@@ -1,0 +1,5 @@
+course,setting,selected_model,cv_macro_f1,selected_k,best_params
+math,no_G1G2,Logistic Regression,0.5219389275297889,40,"{'model__C': 1, 'select__k': 40}"
+math,with_G1G2,Random Forest,0.8747661309459063,40,"{'model__max_depth': None, 'model__min_samples_leaf': 3, 'model__n_estimators': 400, 'select__k': 40}"
+portuguese,no_G1G2,Random Forest,0.5838679483190137,all,"{'model__max_depth': None, 'model__min_samples_leaf': 3, 'model__n_estimators': 400, 'select__k': 'all'}"
+portuguese,with_G1G2,Random Forest,0.8075588210174677,all,"{'model__max_depth': 10, 'model__min_samples_leaf': 3, 'model__n_estimators': 400, 'select__k': 'all'}"

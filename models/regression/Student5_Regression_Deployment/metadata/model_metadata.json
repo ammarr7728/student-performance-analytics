@@ -1,0 +1,16 @@
+{
+    "Math": {
+        "model_name": "Tuned Random Forest",
+        "mean_cv_rmse": 3.758901930190665,
+        "std_cv_rmse": 0.3684591903952286,
+        "feature_count": 47,
+        "target": "G3"
+    },
+    "Portuguese": {
+        "model_name": "Tuned Random Forest",
+        "mean_cv_rmse": 2.5575596303773556,
+        "std_cv_rmse": 0.17280271716339565,
+        "feature_count": 47,
+        "target": "G3"
+    }
+}

@@ -1,0 +1,28 @@
+file,intended for,rows,n feature cols,label/metadata cols
+FEATURE_COLUMNS.csv,Documentation,293,,
+class_distribution.csv,Class balance check (Train vs Test),10,,
+combined_clean_encoded.csv,EDA / source for clustering recipe - NOT clustering-ready,1044,39,"G3, course, zero_grade, pass_fail, risk_level, risk_code, _src, profile_group_id"
+combined_clustering_ready_no_G1G2.csv,"Clustering (Student 5): encoded + scaled, no labels",1044,48,
+combined_no_G1G2_preprocessor.joblib,Deployment / reuse of the fitted pipeline,,,
+combined_no_G1G2_test.csv,"Classification + Regression (combined, course_portuguese included)",215,48,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+combined_no_G1G2_train.csv,"Classification + Regression (combined, course_portuguese included)",829,48,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+combined_with_G1G2_preprocessor.joblib,Deployment / reuse of the fitted pipeline,,,
+combined_with_G1G2_test.csv,"Classification + Regression (combined, course_portuguese included)",215,51,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+combined_with_G1G2_train.csv,"Classification + Regression (combined, course_portuguese included)",829,51,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+math_clean_encoded.csv,EDA / source for clustering recipe - NOT clustering-ready,395,38,"G3, course, zero_grade, pass_fail, risk_level, risk_code"
+math_clustering_ready_no_G1G2.csv,"Clustering (Student 5): encoded + scaled, no labels",395,47,
+math_no_G1G2_preprocessor.joblib,Deployment / reuse of the fitted pipeline,,,
+math_no_G1G2_test.csv,Classification + Regression,79,47,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+math_no_G1G2_train.csv,Classification + Regression,316,47,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+math_with_G1G2_preprocessor.joblib,Deployment / reuse of the fitted pipeline,,,
+math_with_G1G2_test.csv,Classification + Regression,79,50,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+math_with_G1G2_train.csv,Classification + Regression,316,50,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+meta.joblib,"Deployment: encoding maps, risk bins, course feature, notes",,,
+portuguese_clean_encoded.csv,EDA / source for clustering recipe - NOT clustering-ready,649,38,"G3, course, zero_grade, pass_fail, risk_level, risk_code"
+portuguese_clustering_ready_no_G1G2.csv,"Clustering (Student 5): encoded + scaled, no labels",649,47,
+portuguese_no_G1G2_preprocessor.joblib,Deployment / reuse of the fitted pipeline,,,
+portuguese_no_G1G2_test.csv,Classification + Regression,130,47,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+portuguese_no_G1G2_train.csv,Classification + Regression,519,47,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+portuguese_with_G1G2_preprocessor.joblib,Deployment / reuse of the fitted pipeline,,,
+portuguese_with_G1G2_test.csv,Classification + Regression,130,50,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"
+portuguese_with_G1G2_train.csv,Classification + Regression,519,50,"course, G3, pass_fail, risk_level, risk_code, zero_grade, profile_group_id, target"

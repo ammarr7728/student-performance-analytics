@@ -1,0 +1,7 @@
+{
+    "overview": "Student Academic Performance and Risk Analysis is a Data Mining project. It analyzes student academic data from Math and Portuguese subjects. The project predicts student academic risk, estimates final grades, and discovers student behaviour patterns.",
+    "classification": "Classification predicts student risk levels. The three risk classes are High Risk, Medium Risk, and Low Risk. Four classification models are available: Math without G1 and G2, Math with G1 and G2, Portuguese without G1 and G2, and Portuguese with G1 and G2. The classification models use Random Forest and Logistic Regression.",
+    "regression": "Regression predicts the student's final grade G3. Separate regression models are available for Math and Portuguese. The selected regression models are tuned Random Forest models.",
+    "clustering": "Clustering discovers groups of students based on behaviour patterns. The project supports K2 and K4 clustering solutions. K2 is more stable than K4. K2 bootstrap ARI is 0.836. K4 bootstrap ARI is 0.472. The K4 solution contains four groups: Low-aspiration and struggling, School-supported, Social and high-alcohol, Steady and focused. These groups are approximate behaviour patterns, not confirmed classifications of individual students.",
+    "evaluation": "Classification is evaluated using Accuracy, Precision, Recall, and Macro F1-score. Regression is evaluated using MAE, RMSE, and R2. Clustering is evaluated using Silhouette Score and Bootstrap ARI."
+}

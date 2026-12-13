@@ -1,0 +1,7 @@
+{
+    "overview": "The main objective of the Student Performance Analytics project is to analyze student academic performance and behaviour using Data Mining techniques. The project uses classification to predict student risk levels, regression to estimate final grades (G3), and clustering to discover groups of students with similar behaviour patterns. It aims to support understanding of student performance and identifying students who may need academic support.",
+    "classification": "Classification predicts student academic risk using three classes: High Risk, Medium Risk, and Low Risk. The project has four classifiers: Math and Portuguese, each with and without G1 and G2.",
+    "regression": "Regression predicts the student's final grade G3. The project uses separate tuned Random Forest regression models for Math and Portuguese.",
+    "evaluation": "Classification is evaluated using Accuracy, Precision, Recall, and Macro F1-score. Regression uses MAE, RMSE, and R2. Clustering uses Silhouette Score and Bootstrap ARI.",
+    "clustering": "The project supports K2 and K4 clustering. K2 has a bootstrap ARI of 0.836, while K4 has a bootstrap ARI of 0.472. K2 is more stable, while K4 provides four more detailed behaviour groups."
+}

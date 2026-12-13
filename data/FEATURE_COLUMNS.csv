@@ -1,0 +1,294 @@
+dataset,feature,kind
+math_with_G1G2,age,scaled numeric/ordinal
+math_with_G1G2,absences_log,scaled numeric/ordinal
+math_with_G1G2,Medu,scaled numeric/ordinal
+math_with_G1G2,Fedu,scaled numeric/ordinal
+math_with_G1G2,studytime,scaled numeric/ordinal
+math_with_G1G2,traveltime,scaled numeric/ordinal
+math_with_G1G2,famrel,scaled numeric/ordinal
+math_with_G1G2,freetime,scaled numeric/ordinal
+math_with_G1G2,goout,scaled numeric/ordinal
+math_with_G1G2,Dalc,scaled numeric/ordinal
+math_with_G1G2,Walc,scaled numeric/ordinal
+math_with_G1G2,health,scaled numeric/ordinal
+math_with_G1G2,failures,scaled numeric/ordinal
+math_with_G1G2,alcohol_total,scaled numeric/ordinal
+math_with_G1G2,parent_edu,scaled numeric/ordinal
+math_with_G1G2,support_total,scaled numeric/ordinal
+math_with_G1G2,G1,scaled numeric/ordinal
+math_with_G1G2,G2,scaled numeric/ordinal
+math_with_G1G2,grade_trend,scaled numeric/ordinal
+math_with_G1G2,school,binary 0/1
+math_with_G1G2,sex,binary 0/1
+math_with_G1G2,address,binary 0/1
+math_with_G1G2,famsize,binary 0/1
+math_with_G1G2,Pstatus,binary 0/1
+math_with_G1G2,schoolsup,binary 0/1
+math_with_G1G2,famsup,binary 0/1
+math_with_G1G2,paid,binary 0/1
+math_with_G1G2,activities,binary 0/1
+math_with_G1G2,nursery,binary 0/1
+math_with_G1G2,higher,binary 0/1
+math_with_G1G2,internet,binary 0/1
+math_with_G1G2,romantic,binary 0/1
+math_with_G1G2,has_failed,binary 0/1
+math_with_G1G2,Mjob_at_home,one-hot
+math_with_G1G2,Mjob_health,one-hot
+math_with_G1G2,Mjob_other,one-hot
+math_with_G1G2,Mjob_services,one-hot
+math_with_G1G2,Mjob_teacher,one-hot
+math_with_G1G2,Fjob_at_home,one-hot
+math_with_G1G2,Fjob_health,one-hot
+math_with_G1G2,Fjob_other,one-hot
+math_with_G1G2,Fjob_services,one-hot
+math_with_G1G2,Fjob_teacher,one-hot
+math_with_G1G2,reason_course,one-hot
+math_with_G1G2,reason_home,one-hot
+math_with_G1G2,reason_other,one-hot
+math_with_G1G2,reason_reputation,one-hot
+math_with_G1G2,guardian_father,one-hot
+math_with_G1G2,guardian_mother,one-hot
+math_with_G1G2,guardian_other,one-hot
+math_no_G1G2,age,scaled numeric/ordinal
+math_no_G1G2,absences_log,scaled numeric/ordinal
+math_no_G1G2,Medu,scaled numeric/ordinal
+math_no_G1G2,Fedu,scaled numeric/ordinal
+math_no_G1G2,studytime,scaled numeric/ordinal
+math_no_G1G2,traveltime,scaled numeric/ordinal
+math_no_G1G2,famrel,scaled numeric/ordinal
+math_no_G1G2,freetime,scaled numeric/ordinal
+math_no_G1G2,goout,scaled numeric/ordinal
+math_no_G1G2,Dalc,scaled numeric/ordinal
+math_no_G1G2,Walc,scaled numeric/ordinal
+math_no_G1G2,health,scaled numeric/ordinal
+math_no_G1G2,failures,scaled numeric/ordinal
+math_no_G1G2,alcohol_total,scaled numeric/ordinal
+math_no_G1G2,parent_edu,scaled numeric/ordinal
+math_no_G1G2,support_total,scaled numeric/ordinal
+math_no_G1G2,school,binary 0/1
+math_no_G1G2,sex,binary 0/1
+math_no_G1G2,address,binary 0/1
+math_no_G1G2,famsize,binary 0/1
+math_no_G1G2,Pstatus,binary 0/1
+math_no_G1G2,schoolsup,binary 0/1
+math_no_G1G2,famsup,binary 0/1
+math_no_G1G2,paid,binary 0/1
+math_no_G1G2,activities,binary 0/1
+math_no_G1G2,nursery,binary 0/1
+math_no_G1G2,higher,binary 0/1
+math_no_G1G2,internet,binary 0/1
+math_no_G1G2,romantic,binary 0/1
+math_no_G1G2,has_failed,binary 0/1
+math_no_G1G2,Mjob_at_home,one-hot
+math_no_G1G2,Mjob_health,one-hot
+math_no_G1G2,Mjob_other,one-hot
+math_no_G1G2,Mjob_services,one-hot
+math_no_G1G2,Mjob_teacher,one-hot
+math_no_G1G2,Fjob_at_home,one-hot
+math_no_G1G2,Fjob_health,one-hot
+math_no_G1G2,Fjob_other,one-hot
+math_no_G1G2,Fjob_services,one-hot
+math_no_G1G2,Fjob_teacher,one-hot
+math_no_G1G2,reason_course,one-hot
+math_no_G1G2,reason_home,one-hot
+math_no_G1G2,reason_other,one-hot
+math_no_G1G2,reason_reputation,one-hot
+math_no_G1G2,guardian_father,one-hot
+math_no_G1G2,guardian_mother,one-hot
+math_no_G1G2,guardian_other,one-hot
+portuguese_with_G1G2,age,scaled numeric/ordinal
+portuguese_with_G1G2,absences_log,scaled numeric/ordinal
+portuguese_with_G1G2,Medu,scaled numeric/ordinal
+portuguese_with_G1G2,Fedu,scaled numeric/ordinal
+portuguese_with_G1G2,studytime,scaled numeric/ordinal
+portuguese_with_G1G2,traveltime,scaled numeric/ordinal
+portuguese_with_G1G2,famrel,scaled numeric/ordinal
+portuguese_with_G1G2,freetime,scaled numeric/ordinal
+portuguese_with_G1G2,goout,scaled numeric/ordinal
+portuguese_with_G1G2,Dalc,scaled numeric/ordinal
+portuguese_with_G1G2,Walc,scaled numeric/ordinal
+portuguese_with_G1G2,health,scaled numeric/ordinal
+portuguese_with_G1G2,failures,scaled numeric/ordinal
+portuguese_with_G1G2,alcohol_total,scaled numeric/ordinal
+portuguese_with_G1G2,parent_edu,scaled numeric/ordinal
+portuguese_with_G1G2,support_total,scaled numeric/ordinal
+portuguese_with_G1G2,G1,scaled numeric/ordinal
+portuguese_with_G1G2,G2,scaled numeric/ordinal
+portuguese_with_G1G2,grade_trend,scaled numeric/ordinal
+portuguese_with_G1G2,school,binary 0/1
+portuguese_with_G1G2,sex,binary 0/1
+portuguese_with_G1G2,address,binary 0/1
+portuguese_with_G1G2,famsize,binary 0/1
+portuguese_with_G1G2,Pstatus,binary 0/1
+portuguese_with_G1G2,schoolsup,binary 0/1
+portuguese_with_G1G2,famsup,binary 0/1
+portuguese_with_G1G2,paid,binary 0/1
+portuguese_with_G1G2,activities,binary 0/1
+portuguese_with_G1G2,nursery,binary 0/1
+portuguese_with_G1G2,higher,binary 0/1
+portuguese_with_G1G2,internet,binary 0/1
+portuguese_with_G1G2,romantic,binary 0/1
+portuguese_with_G1G2,has_failed,binary 0/1
+portuguese_with_G1G2,Mjob_at_home,one-hot
+portuguese_with_G1G2,Mjob_health,one-hot
+portuguese_with_G1G2,Mjob_other,one-hot
+portuguese_with_G1G2,Mjob_services,one-hot
+portuguese_with_G1G2,Mjob_teacher,one-hot
+portuguese_with_G1G2,Fjob_at_home,one-hot
+portuguese_with_G1G2,Fjob_health,one-hot
+portuguese_with_G1G2,Fjob_other,one-hot
+portuguese_with_G1G2,Fjob_services,one-hot
+portuguese_with_G1G2,Fjob_teacher,one-hot
+portuguese_with_G1G2,reason_course,one-hot
+portuguese_with_G1G2,reason_home,one-hot
+portuguese_with_G1G2,reason_other,one-hot
+portuguese_with_G1G2,reason_reputation,one-hot
+portuguese_with_G1G2,guardian_father,one-hot
+portuguese_with_G1G2,guardian_mother,one-hot
+portuguese_with_G1G2,guardian_other,one-hot
+portuguese_no_G1G2,age,scaled numeric/ordinal
+portuguese_no_G1G2,absences_log,scaled numeric/ordinal
+portuguese_no_G1G2,Medu,scaled numeric/ordinal
+portuguese_no_G1G2,Fedu,scaled numeric/ordinal
+portuguese_no_G1G2,studytime,scaled numeric/ordinal
+portuguese_no_G1G2,traveltime,scaled numeric/ordinal
+portuguese_no_G1G2,famrel,scaled numeric/ordinal
+portuguese_no_G1G2,freetime,scaled numeric/ordinal
+portuguese_no_G1G2,goout,scaled numeric/ordinal
+portuguese_no_G1G2,Dalc,scaled numeric/ordinal
+portuguese_no_G1G2,Walc,scaled numeric/ordinal
+portuguese_no_G1G2,health,scaled numeric/ordinal
+portuguese_no_G1G2,failures,scaled numeric/ordinal
+portuguese_no_G1G2,alcohol_total,scaled numeric/ordinal
+portuguese_no_G1G2,parent_edu,scaled numeric/ordinal
+portuguese_no_G1G2,support_total,scaled numeric/ordinal
+portuguese_no_G1G2,school,binary 0/1
+portuguese_no_G1G2,sex,binary 0/1
+portuguese_no_G1G2,address,binary 0/1
+portuguese_no_G1G2,famsize,binary 0/1
+portuguese_no_G1G2,Pstatus,binary 0/1
+portuguese_no_G1G2,schoolsup,binary 0/1
+portuguese_no_G1G2,famsup,binary 0/1
+portuguese_no_G1G2,paid,binary 0/1
+portuguese_no_G1G2,activities,binary 0/1
+portuguese_no_G1G2,nursery,binary 0/1
+portuguese_no_G1G2,higher,binary 0/1
+portuguese_no_G1G2,internet,binary 0/1
+portuguese_no_G1G2,romantic,binary 0/1
+portuguese_no_G1G2,has_failed,binary 0/1
+portuguese_no_G1G2,Mjob_at_home,one-hot
+portuguese_no_G1G2,Mjob_health,one-hot
+portuguese_no_G1G2,Mjob_other,one-hot
+portuguese_no_G1G2,Mjob_services,one-hot
+portuguese_no_G1G2,Mjob_teacher,one-hot
+portuguese_no_G1G2,Fjob_at_home,one-hot
+portuguese_no_G1G2,Fjob_health,one-hot
+portuguese_no_G1G2,Fjob_other,one-hot
+portuguese_no_G1G2,Fjob_services,one-hot
+portuguese_no_G1G2,Fjob_teacher,one-hot
+portuguese_no_G1G2,reason_course,one-hot
+portuguese_no_G1G2,reason_home,one-hot
+portuguese_no_G1G2,reason_other,one-hot
+portuguese_no_G1G2,reason_reputation,one-hot
+portuguese_no_G1G2,guardian_father,one-hot
+portuguese_no_G1G2,guardian_mother,one-hot
+portuguese_no_G1G2,guardian_other,one-hot
+combined_with_G1G2,age,scaled numeric/ordinal
+combined_with_G1G2,absences_log,scaled numeric/ordinal
+combined_with_G1G2,Medu,scaled numeric/ordinal
+combined_with_G1G2,Fedu,scaled numeric/ordinal
+combined_with_G1G2,studytime,scaled numeric/ordinal
+combined_with_G1G2,traveltime,scaled numeric/ordinal
+combined_with_G1G2,famrel,scaled numeric/ordinal
+combined_with_G1G2,freetime,scaled numeric/ordinal
+combined_with_G1G2,goout,scaled numeric/ordinal
+combined_with_G1G2,Dalc,scaled numeric/ordinal
+combined_with_G1G2,Walc,scaled numeric/ordinal
+combined_with_G1G2,health,scaled numeric/ordinal
+combined_with_G1G2,failures,scaled numeric/ordinal
+combined_with_G1G2,alcohol_total,scaled numeric/ordinal
+combined_with_G1G2,parent_edu,scaled numeric/ordinal
+combined_with_G1G2,support_total,scaled numeric/ordinal
+combined_with_G1G2,G1,scaled numeric/ordinal
+combined_with_G1G2,G2,scaled numeric/ordinal
+combined_with_G1G2,grade_trend,scaled numeric/ordinal
+combined_with_G1G2,school,binary 0/1
+combined_with_G1G2,sex,binary 0/1
+combined_with_G1G2,address,binary 0/1
+combined_with_G1G2,famsize,binary 0/1
+combined_with_G1G2,Pstatus,binary 0/1
+combined_with_G1G2,schoolsup,binary 0/1
+combined_with_G1G2,famsup,binary 0/1
+combined_with_G1G2,paid,binary 0/1
+combined_with_G1G2,activities,binary 0/1
+combined_with_G1G2,nursery,binary 0/1
+combined_with_G1G2,higher,binary 0/1
+combined_with_G1G2,internet,binary 0/1
+combined_with_G1G2,romantic,binary 0/1
+combined_with_G1G2,has_failed,binary 0/1
+combined_with_G1G2,course_portuguese,binary 0/1
+combined_with_G1G2,Mjob_at_home,one-hot
+combined_with_G1G2,Mjob_health,one-hot
+combined_with_G1G2,Mjob_other,one-hot
+combined_with_G1G2,Mjob_services,one-hot
+combined_with_G1G2,Mjob_teacher,one-hot
+combined_with_G1G2,Fjob_at_home,one-hot
+combined_with_G1G2,Fjob_health,one-hot
+combined_with_G1G2,Fjob_other,one-hot
+combined_with_G1G2,Fjob_services,one-hot
+combined_with_G1G2,Fjob_teacher,one-hot
+combined_with_G1G2,reason_course,one-hot
+combined_with_G1G2,reason_home,one-hot
+combined_with_G1G2,reason_other,one-hot
+combined_with_G1G2,reason_reputation,one-hot
+combined_with_G1G2,guardian_father,one-hot
+combined_with_G1G2,guardian_mother,one-hot
+combined_with_G1G2,guardian_other,one-hot
+combined_no_G1G2,age,scaled numeric/ordinal
+combined_no_G1G2,absences_log,scaled numeric/ordinal
+combined_no_G1G2,Medu,scaled numeric/ordinal
+combined_no_G1G2,Fedu,scaled numeric/ordinal
+combined_no_G1G2,studytime,scaled numeric/ordinal
+combined_no_G1G2,traveltime,scaled numeric/ordinal
+combined_no_G1G2,famrel,scaled numeric/ordinal
+combined_no_G1G2,freetime,scaled numeric/ordinal
+combined_no_G1G2,goout,scaled numeric/ordinal
+combined_no_G1G2,Dalc,scaled numeric/ordinal
+combined_no_G1G2,Walc,scaled numeric/ordinal
+combined_no_G1G2,health,scaled numeric/ordinal
+combined_no_G1G2,failures,scaled numeric/ordinal
+combined_no_G1G2,alcohol_total,scaled numeric/ordinal
+combined_no_G1G2,parent_edu,scaled numeric/ordinal
+combined_no_G1G2,support_total,scaled numeric/ordinal
+combined_no_G1G2,school,binary 0/1
+combined_no_G1G2,sex,binary 0/1
+combined_no_G1G2,address,binary 0/1
+combined_no_G1G2,famsize,binary 0/1
+combined_no_G1G2,Pstatus,binary 0/1
+combined_no_G1G2,schoolsup,binary 0/1
+combined_no_G1G2,famsup,binary 0/1
+combined_no_G1G2,paid,binary 0/1
+combined_no_G1G2,activities,binary 0/1
+combined_no_G1G2,nursery,binary 0/1
+combined_no_G1G2,higher,binary 0/1
+combined_no_G1G2,internet,binary 0/1
+combined_no_G1G2,romantic,binary 0/1
+combined_no_G1G2,has_failed,binary 0/1
+combined_no_G1G2,course_portuguese,binary 0/1
+combined_no_G1G2,Mjob_at_home,one-hot
+combined_no_G1G2,Mjob_health,one-hot
+combined_no_G1G2,Mjob_other,one-hot
+combined_no_G1G2,Mjob_services,one-hot
+combined_no_G1G2,Mjob_teacher,one-hot
+combined_no_G1G2,Fjob_at_home,one-hot
+combined_no_G1G2,Fjob_health,one-hot
+combined_no_G1G2,Fjob_other,one-hot
+combined_no_G1G2,Fjob_services,one-hot
+combined_no_G1G2,Fjob_teacher,one-hot
+combined_no_G1G2,reason_course,one-hot
+combined_no_G1G2,reason_home,one-hot
+combined_no_G1G2,reason_other,one-hot
+combined_no_G1G2,reason_reputation,one-hot
+combined_no_G1G2,guardian_father,one-hot
+combined_no_G1G2,guardian_mother,one-hot
+combined_no_G1G2,guardian_other,one-hot

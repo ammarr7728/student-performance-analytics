@@ -1,0 +1,20 @@
+# Large local model
+models/smart_assistant/flan_t5_small/model.safetensors
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+credentials.json
+token.json
+ngrok.yml
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store

@@ -1,0 +1,11 @@
+dataset,course,split,n,high,medium,low,high_%,medium_%,low_%
+math,math,train,316,104,132,80,32.9,41.8,25.3
+math,math,test,79,26,33,20,32.9,41.8,25.3
+portuguese,portuguese,train,519,80,284,155,15.4,54.7,29.9
+portuguese,portuguese,test,130,20,71,39,15.4,54.6,30.0
+combined,math,train,311,104,130,77,33.4,41.8,24.8
+combined,portuguese,train,518,78,286,154,15.1,55.2,29.7
+combined,all courses,train,829,182,416,231,22.0,50.2,27.9
+combined,math,test,84,26,35,23,31.0,41.7,27.4
+combined,portuguese,test,131,22,69,40,16.8,52.7,30.5
+combined,all courses,test,215,48,104,63,22.3,48.4,29.3
